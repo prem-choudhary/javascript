@@ -1,4 +1,5 @@
 //  This all are a javascript Function to print some value to terminal
+
 console.log("Hello"); // Hello
 console.warn("Hello from JavaScript");
 console.error("failed to fetch data from API");
