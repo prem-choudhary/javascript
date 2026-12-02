@@ -9,9 +9,11 @@ function CountingEvenOdd(arr) {
       odd_count++;
     }
   }
+
   console.log("Number of even elements = " + even_count);
   console.log("Number of odd elements = " + odd_count);
 }
+
 let arr = [2, 3, 4, 5, 6];
 CountingEvenOdd(arr);
 console.log(
