@@ -15,6 +15,5 @@ var student = {
     pineCode: "0001",
   },
 };
-
 console.log(student.marks);
 console.log(student.address.city);
