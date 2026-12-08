@@ -5,6 +5,7 @@ var student = {
   city: "Mumbai",
 };
 console.log(student);
+
 // i print only name of student
 
 console.log(student["name"]);
