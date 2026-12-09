@@ -10,11 +10,9 @@ var obj1 = friends[0];
 // console.log(obj1.name);
 // console.log(obj1.age);
 // console.log(obj1.city);
-
 // console.log(friends);
 // console.log(friends[0]);
 // console.log(friends[0]);
-
 var obj2 = friends[1];
 // console.log(friends[1]);
 // console.log(obj2.name1);
