@@ -20,5 +20,5 @@ var obj2 = friends[1];
 console.log(friends[0].name, friends[0].age, friends[0].city);
 // console.log(friends[1].name);
 // console.log(friends[2].name);
-
 // console.log(friends[1]["name"]);
+
