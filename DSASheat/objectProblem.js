@@ -1,5 +1,4 @@
 // my task is print three name of my friends and some details
-
 var friends = [
   { name: "Maou", age: 23, city: "Surat" },
   { name1: "Praveen", age: 24, city: "marwar junction" },
