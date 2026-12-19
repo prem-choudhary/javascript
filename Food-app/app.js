@@ -176,7 +176,7 @@ function toggleFoodDetails(card) {
     description.classList.remove("line-clamp-2");
     details.classList.remove("hidden");
   }
-}
+
 // Cart functions
 function addToCart(food) {
   const existing = cartItems.find((item) => item.id === food.id);
