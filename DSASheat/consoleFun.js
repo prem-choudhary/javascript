@@ -6,7 +6,7 @@ console.info("this is information ");
 const arr = [
   { name: "prem", age: 20, gander: "male" },
   { name: "Aarti", age: 18, gander: "female" },
-];
+]
 console.table(arr);
 console.time("API Fetch ");
 setTimeout(() => {
@@ -19,4 +19,4 @@ console.log("Age: 25");
 console.log("Role: Admin");
 console.groupEnd();
 //  const element = document.querySelector("#app");
-//  console.dir(element);
+//  console.dir(element)
